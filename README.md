@@ -15,23 +15,23 @@ Hệ thống quản lý thư viện và đọc sách điện tử.
 | Service | Repository | Port |
 |---|---|---|
 | User & Wallet | [User Service](https://github.com/nguyenvanquyen-p3t/library-user-service) | 5001 |
-| Book & E-Reading | Bổ sung link | 3002 |
+| Book & E-Reading | [Book Service](https://github.com/HuynhThiNhuQuynh/library-book-service) | 3002 |
 | Borrow & Return | [Borrow Service](https://github.com/HuynhThiNhuQuynh/library-borrow-service) | 5003 |
-| System Admin | Bổ sung link | 4000 |
+| System Admin | [Admin Servic](https://github.com/HuynhThiNhuQuynh/library-admin-service) | 4000 |
 | API Gateway | [API Gateway](https://github.com/HuynhThiNhuQuynh/library-api-gateway) | 8080 |
 
 ## 3. Frontend Repositories
 
 | Nền tảng | Repository |
 |---|---|
-| Web Frontend | Bổ sung link |
-| Android Mobile | Bổ sung link |
+| Web Frontend | [web Fronend](https://github.com/HuynhThiNhuQuynh/library-web-frontend) |
+| Android Mobile | [Android Mobile](https://github.com/HuynhThiNhuQuynh/library-mobile-android) |
 
 ## 4. Tài liệu và công cụ
 
 | Tài liệu | Đường dẫn |
 |---|---|
-| Báo cáo đồ án | Bổ sung link |
+| Báo cáo đồ án | Bổ sung link  |
 | Thiết kế Figma | Bổ sung link |
 | Postman Workspace | Bổ sung link |
 | API Contract | Bổ sung link |
